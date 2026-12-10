@@ -1,0 +1,27 @@
+{
+  "bookings": [
+    {
+      "customerName": "Nguyễn Văn Anh",
+      "roomType": "Phòng đơn",
+      "checkIn": "2026-12-15",
+      "checkOut": "2026-12-17",
+      "status": "đã đặt",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "customerName": "Trần Thị Bình",
+      "roomType": "Phòng đôi",
+      "checkIn": "2026-12-18",
+      "checkOut": "2026-12-20",
+      "status": "đã hủy"
+    }
+  ],
+  "users": [
+    {
+      "email": "ninhviethoang130525@gmail.com",
+      "password": "$2a$10$53VyKaYNWARNe2skNAEIwu8DitI1Uou40uvlQHj.LY0VFq0dS0bwy",
+      "id": 1
+    }
+  ]
+}
